@@ -1,0 +1,12 @@
+export const CONFIG = {
+  SUPABASE_URL: process.env.EXPO_PUBLIC_SUPABASE_URL || 'https://your-project.supabase.co',
+  SUPABASE_ANON_KEY: process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY || 'your-anon-key',
+  BACKEND_URL: process.env.EXPO_PUBLIC_BACKEND_URL || 'http://localhost:8000',
+  GOOGLE_CLIENT_ID: process.env.EXPO_PUBLIC_GOOGLE_CLIENT_ID || '',
+  GOOGLE_CLIENT_ID_IOS: process.env.EXPO_PUBLIC_GOOGLE_CLIENT_ID_IOS || '',
+  GOOGLE_CLIENT_ID_ANDROID: process.env.EXPO_PUBLIC_GOOGLE_CLIENT_ID_ANDROID || '',
+  MAX_FREE_SCANS_PER_DAY: 3,
+  MAX_FREE_DEADLINES: 50,
+  SCAN_BATCH_SIZE: 10,
+  DEFAULT_SCAN_DAYS: 90,
+};

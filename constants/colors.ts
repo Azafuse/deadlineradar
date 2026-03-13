@@ -1,0 +1,36 @@
+export const Colors = {
+  light: {
+    primary: '#e94560',
+    primaryLight: '#ff6b81',
+    secondary: '#0f3460',
+    background: '#f8f9fa',
+    surface: '#ffffff',
+    surfaceElevated: '#ffffff',
+    text: '#1a1a2e',
+    textSecondary: '#6c757d',
+    textMuted: '#adb5bd',
+    border: '#e9ecef',
+    success: '#2ecc71',
+    warning: '#f39c12',
+    error: '#e74c3c',
+    cardShadow: 'rgba(0, 0, 0, 0.08)',
+  },
+  dark: {
+    primary: '#e94560',
+    primaryLight: '#ff6b81',
+    secondary: '#16213e',
+    background: '#0f0f23',
+    surface: '#1a1a2e',
+    surfaceElevated: '#16213e',
+    text: '#f8f9fa',
+    textSecondary: '#adb5bd',
+    textMuted: '#6c757d',
+    border: '#2d2d44',
+    success: '#2ecc71',
+    warning: '#f39c12',
+    error: '#e74c3c',
+    cardShadow: 'rgba(0, 0, 0, 0.3)',
+  },
+};
+
+export type ThemeColors = typeof Colors.light;
